@@ -1,0 +1,86 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#ebe6e0;
+}
+
+/* MAIN LAYOUT */
+
+.layout{
+  width:100%;
+  min-height:100vh;
+  padding:20px;
+}
+
+/* HEADER */
+
+.header{
+  width:100%;
+  background:#e9d4b8;
+  text-align:center;
+  padding:40px;
+  border: 0.5px solid grey;
+  margin-bottom: 20px;
+}
+
+/* FOOTER */
+
+.footer{
+  background:#dfa95a;
+  padding:40px;
+  border-radius:10px;
+  max-width:1400px;
+  margin:auto;
+  border: 0.5px solid grey;
+  text-align:center;
+}
+
+/* GRID DE CARDS */
+
+.cards{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap:30px;
+  justify-items:center;
+  margin-bottom:30px;
+}
+
+/* CARD */
+
+.card{
+  width:100%;
+  max-width:220px;
+  height:300px;   /* hace la tarjeta vertical */
+  border-radius:10px;
+  overflow:hidden;
+  background:white;
+  border: 0.5px solid grey;
+}
+
+/* PARTE SUPERIOR CARD */
+
+.card-top{
+  background:#b6a175;
+  height:65%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  border: 0.5px solid grey;
+}
+
+.card-bottom{
+  background:#e2e2e2;
+  height:35%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* TEXTO INFERIOR */
+
